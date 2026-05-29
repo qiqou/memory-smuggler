@@ -1,4 +1,4 @@
-# 记忆走私犯 — Memory Smuggler
+# 记忆走私犯 — agent Memory Smuggler
 
 > _"而选择——在一切都被篡改之后——是唯一剩下的、无法被覆盖的东西。"_
 
